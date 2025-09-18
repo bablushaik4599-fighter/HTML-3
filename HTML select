@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><h1><i>ROYAL ENFIELD</i></h1></title>
+</head>
+<body>
+    <h2> drop down button </h2>
+    <label for="bikes">choose a bike:</label>
+    <select id="bikes" name="bikes">
+        <option value=" "></option>
+        <option value="CLASSIC 350">CLASSIC 350</option>
+        <option value="INTERCEPTOR">INTERCEPTOR</option>
+        <option value="BULLET 350">BULLET 350</option>
+        <option value="GT 650">GT 650</option>
+        <option value="ELECTRA">ELECTRA</option>
+    
+</body>
+</html>
